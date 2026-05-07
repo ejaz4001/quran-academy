@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بلاگ - قرآن اکیڈمی</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="اکیڈمی لوگو" class="logo-img">
+                <span class="logo-text">Academy (اکیڈمی)</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-en="Home">ہوم</a></li>
+                <li><a href="about.html" data-en="About">ہمارے بارے میں</a></li>
+                <li><a href="courses.html" data-en="Courses">کورسز</a></li>
+                <li><a href="blog.html" data-en="Blog">بلاگ</a></li>
+                <li><a href="contact.html" data-en="Contact">رابطہ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" id="btn-ur">اردو</button>
+                    <button class="lang-btn" id="btn-en">EN</button>
+                </div>
+                <a href="login.html" class="btn-text" data-en="Login">لاگ ان</a>
+                <a href="courses.html" class="btn-primary" data-en="Get Started">شروع کریں</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="مینیو کھولیں">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>اسلامی بلاگ</h1>
+                <p>قرآن و سنت کی روشنی میں مفید معلومات اور اسباق۔</p>
+            </div>
+        </section>
+
+        <section class="container blog-page">
+            <div class="blog-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin: 60px 0;">
+                <article class="blog-card" style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05);">
+                    <div style="height: 200px; background: var(--primary-gradient);"></div>
+                    <div style="padding: 25px;">
+                        <h3>تجوید کی اہمیت</h3>
+                        <p>قرآن پاک کو اس کے صحیح تلفظ کے ساتھ پڑھنا کیوں ضروری ہے؟ جانیے اس بلاگ میں۔</p>
+                        <a href="#" style="color: var(--primary-color); font-weight: 600;">مزید پڑھیں &gt;</a>
+                    </div>
+                </article>
+                <article class="blog-card" style="background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05);">
+                    <div style="height: 200px; background: var(--secondary-color);"></div>
+                    <div style="padding: 25px;">
+                        <h3>بچوں کی اسلامی تربیت</h3>
+                        <p>اپنے بچوں کو قرآن کی تعلیم کی طرف راغب کرنے کے 5 بہترین طریقے۔</p>
+                        <a href="#" style="color: var(--primary-color); font-weight: 600;">مزید پڑھیں &gt;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Same Footer -->
+        <div class="container footer-grid">
+            <div class="footer-contact">
+                <h4>رابطہ</h4>
+                <ul>
+                    <li><a href="mailto:ijaz6043jgf@gmail.com">ijaz6043jgf@gmail.com</a></li>
+                    <li>فیصل آباد، پنجاب، پاکستان</li>
+                    <li><a href="https://wa.me/923025444001" target="_blank">واٹس ایپ: +92 302 5444001</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2023 قرآن اکیڈمی۔ تمام جملہ حقوق محفوظ ہیں۔</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
